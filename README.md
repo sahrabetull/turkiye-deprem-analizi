@@ -1,0 +1,1 @@
+# turkiye-deprem-analizi
