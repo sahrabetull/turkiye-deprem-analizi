@@ -19,8 +19,21 @@ Deprem büyüklüğü 3.0 ve üzeri kayıtları kapsar.
 - Bir bölgeye eşleşmeyen kayıtlar "Diğer" grubundadır.
 - 7 gün / 50 km sınırındaki her sarsıntı kesin artçı değildir.
 
-## Sonraki adım
-Python ile grafikler ve deprem haritası.
+## Grafik ve Harita
+![Yıllara göre deprem sayısı](yillik_deprem.png)
+
+![5 ve üzeri depremler haritası](harita.png)
+
+## Kullanılan Araçlar
+SQL Server, Python (pandas, SQLAlchemy, matplotlib, folium)
+
+## Bulgular
+- (grafikten bir gözlem)
+- (haritadan bir gözlem)
+- (bölge sorgusundan bir gözlem)
+
+## Sonraki Adım
+Fay hattı analizi.
 
 ## Veri Kaynağı
 - Kaynak: AFAD (Afet ve Acil Durum Yönetimi Başkanlığı), Deprem Dairesi Başkanlığı
