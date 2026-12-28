@@ -21,3 +21,10 @@ Deprem büyüklüğü 3.0 ve üzeri kayıtları kapsar.
 
 ## Sonraki adım
 Python ile grafikler ve deprem haritası.
+
+## Veri Kaynağı
+- Kaynak: AFAD (Afet ve Acil Durum Yönetimi Başkanlığı), Deprem Dairesi Başkanlığı
+- Deprem kataloğu: https://deprem.afad.gov.tr/event-catalog
+- Tarih aralığı: 1990-2026
+- Filtre: büyüklük 3.0 ve üzeri
+- İndirme tarihi:27.12.2026 
